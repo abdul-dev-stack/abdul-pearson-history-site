@@ -1,0 +1,972 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ghana Historical — The Complete National Journey</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,900;1,9..144,300;1,9..144,400;1,9..144,600&family=Outfit:wght@300;400;500;600;700;800;900&family=Libre+Caslon+Text:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="last.css">
+<style>
+/* ═══════════════════════════════════════════════
+   WARM PARCHMENT DESIGN SYSTEM
+   Ghana colours: Red #CE1126 · Gold #FCD116 · Green #006B3F
+═══════════════════════════════════════════════ */
+
+</style>
+</head>
+<body>
+
+<div id="ovl"></div>
+<div class="kente-stripe"></div>
+
+<!-- ════════ NAV ════════ -->
+<nav id="nav">
+  <div class="nav-brand" onclick="gp('home')">🇬🇭 <span>Ghana</span> Historical</div>
+  <ul class="nav-links">
+    <li><a onclick="gp('home')" data-pg="home">Home</a></li>
+    <div class="nav-sep"></div>
+    <li><a onclick="gp('origins')" data-pg="origins"> Origins</a></li>
+    <li><a onclick="gp('kingdoms')" data-pg="kingdoms"> Kingdoms</a></li>
+    <li><a onclick="gp('colonial')" data-pg="colonial">Colonial</a></li>
+    <li><a onclick="gp('freedom')" data-pg="freedom"> Freedom</a></li>
+    <li><a onclick="gp('modern')" data-pg="modern"> Modern</a></li>
+    <div class="nav-sep"></div>
+    <li><a onclick="gp('map')" data-pg="map">🗺️ Map</a></li>
+  </ul>
+  <button class="ham" id="ham" onclick="toggleMob()">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+<!-- Mobile nav -->
+<div class="nav-mob" id="navMob">
+  <a onclick="gp('home');closeMob()">🏠 Home</a>
+  <a onclick="gp('origins');closeMob()">Ancient Origins</a>
+  <a onclick="gp('kingdoms');closeMob()"> Kingdoms</a>
+  <a onclick="gp('colonial');closeMob()"> Colonial Era</a>
+  <a onclick="gp('freedom');closeMob()">IRoad to Freedom</a>
+  <a onclick="gp('modern');closeMob()">Modern Ghana</a>
+  <a onclick="gp('map');closeMob()">🗺️ Interactive Map</a>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  HOME
+════════════════════════════════════════════════════ -->
+<div class="pg-on" id="home">
+  <section id="home-section">
+  <div class="hero-wrap">
+    <div class="hero-inner">
+      <div class="hero-flag">
+        <div class="hf-r"></div>
+        <div class="hf-y"><span class="hf-star">★</span></div>
+        <div class="hf-g"></div>
+      </div>
+
+      <span class="hero-tag">✦ The Complete National Journey · From Prehistoric to Present ✦</span>
+
+      <h1 class="hero-title">
+        <span class="ht-red">GHA</span><span class="ht-gold">NA</span><br>
+        <span class="ht-outline" style="font-size:.58em;letter-spacing:.1em;">HISTORICAL</span>
+      </h1>
+      <p class="hero-sub">Where Every Kingdom, Every People, Every Story Is Told</p>
+      <div class="hero-rule"><span>✦</span></div>
+      <p class="hero-desc">
+        From the very first stone tool pressed into Volta River gravel ten thousand years before Christ — through the splendour of twelve kingdoms, the horror of the slave trade, the fire of liberation — to the democratic beacon of modern Africa. Ghana's unabridged, deeply told national journey.
+      </p>
+      <div class="hero-chapters">
+        <div class="hc-tile" onclick="gp('origins')"><span class="hc-num">Chapter I</span><span class="hc-ico">🏛️</span><span class="hc-name">Ancient Origins</span><p class="hc-sub">10,000 BCE — 1000 CE</p></div>
+        <div class="hc-tile" onclick="gp('kingdoms')"><span class="hc-num">Chapter II</span><span class="hc-ico">♛</span><span class="hc-name">The Kingdoms</span><p class="hc-sub">All Kingdoms · 1000–1902</p></div>
+        <div class="hc-tile" onclick="gp('colonial')"><span class="hc-num">Chapter III</span><span class="hc-ico">⚓</span><span class="hc-name">Colonial Era</span><p class="hc-sub">1471 — 1947</p></div>
+        <div class="hc-tile" onclick="gp('freedom')"><span class="hc-num">Chapter IV</span><span class="hc-ico">🕊️</span><span class="hc-name">Road to Freedom</span><p class="hc-sub">1947 — 1957</p></div>
+        <div class="hc-tile" onclick="gp('modern')"><span class="hc-num">Chapter V</span><span class="hc-ico">⭐</span><span class="hc-name">Modern Ghana</span><p class="hc-sub">1957 — Present</p></div>
+      </div>
+    </div>
+  </div>
+  <!-- Facts strip on home -->
+  <div class="hero-facts">
+    <div class="hf-cell"><span class="hf-n red">10,000</span><span class="hf-l">BCE — First Settlements</span></div>
+    <div class="hf-cell"><span class="hf-n gold">12+</span><span class="hf-l">Pre-Colonial Kingdoms</span></div>
+    <div class="hf-cell"><span class="hf-n green">1482</span><span class="hf-l">Portuguese Arrive</span></div>
+    <div class="hf-cell"><span class="hf-n red">1701</span><span class="hf-l">Ashanti Empire Founded</span></div>
+    <div class="hf-cell"><span class="hf-n gold">1957</span><span class="hf-l">1st African Independence</span></div>
+    <div class="hf-cell"><span class="hf-n green">35M+</span><span class="hf-l">Population Today</span></div>
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <footer>
+    <div class="ft-brand">Ghana Historical</div>
+    <div class="ft-sub">The Complete National Journey — Researched from Wikipedia, Britannica & Academic Sources</div>
+    <div class="ft-motto">"Freedom and Justice" — Motto of the Republic of Ghana</div>
+    <div class="ft-links">
+      <a onclick="gp('origins')">Origins</a>
+      <a onclick="gp('kingdoms')">Kingdoms</a>
+      <a onclick="gp('colonial')">Colonial</a>
+      <a onclick="gp('freedom')">Freedom</a>
+      <a onclick="gp('modern')">Modern</a>
+      <a onclick="gp('map')">Map</a>
+    </div>
+  </footer>
+  </section>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  PAGE I — ANCIENT ORIGINS
+════════════════════════════════════════════════════ -->
+<div class="pg" id="origins">
+  <div class="pghero r">
+    <div class="phnum">I</div>
+    <div>
+      <span class="ph-tag">Chapter One · 10,000 BCE — 1000 CE</span>
+      <h1>Ancient <em>Origins</em></h1>
+      <p class="ph-sub">Before the nation had a name, the land was already ancient — shaped by ten thousand years of human civilisation, gold-laced rivers, and the slow formation of kingdoms yet unborn.</p>
+    </div>
+  </div>
+
+  <!-- FUN FACT BAR -->
+  <div class="funfact">
+    <span class="funfact-label">✦ Did You Know</span>
+    <p>The oldest archaeological tools in Ghana were found in the fossil gravels of the Volta, Dayi, Oti and Birim rivers — evidence of human habitation stretching back tens of thousands of years.</p>
+  </div>
+
+  <div class="pgb">
+
+    <div class="g2 rv">
+      <div>
+        <span class="slbl r">✦ The Earliest Peoples</span>
+        <h2 class="sh2 r">A Land <em>Older Than Memory</em></h2>
+        <p class="sp lead">Archaeological remains found in Ghana's coastal zone confirm habitation since the <strong>early Bronze Age (c. 4000 BCE)</strong>. Communities built their lives around the lagoons and rivers of the Gulf of Guinea coast. Between <strong>2000 and 500 BCE</strong>, sedentism became firmly established — people were farming sorghum and millet, herding cattle, and building the first permanent villages.</p>
+        <p class="sp">The <strong>Kintampo Culture (~2000 BCE)</strong> — discovered at rock shelters in Brong-Ahafo — is among West Africa's most significant prehistoric cultures. Kintampo people herded cattle, kept goats, cultivated oil palms, and created unique <strong>grooved stone rasps</strong> found at over 500 archaeological sites, found nowhere else on Earth. They were the foundation of Ghana's future.</p>
+        <p class="sp">By the <strong>10th–11th centuries CE</strong>, migration from the north and east brought new peoples into the territory. The earliest towns arose at strategic trade positions — <strong>Begho</strong> on the Trans-Saharan trade route attracted Mali Empire caravans from around <strong>1100 CE</strong>, trading gold, ivory, salt, kola nuts, and cloth.</p>
+      </div>
+      <div>
+        <div class="imgf brd-red" style="height:380px;margin-bottom:14px;">
+          <img src="https://i.pinimg.com/1200x/4b/87/f5/4b87f5ebb8685578a37b41c93a9ad238.jpg" alt="">
+          <div class="icap">Ghana — 16 Administrative Regions</div>
+          <div class="ibdg">Modern Geography</div>
+        </div>
+        <div class="imgf" style="height:185px;">
+          <img src="https://i.pinimg.com/736x/9f/18/48/9f18489ac9df555e0626309dd3141714.jpg" alt="">
+          <div class="icap">Ghana's position in West Africa</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sband rv">
+      <div class="sgrid">
+        <div class="scell r"><span class="sn">10,000+</span><span class="sl">BCE — Stone Age on Volta River</span></div>
+        <div class="scell y"><span class="sn">4000</span><span class="sl">BCE — Bronze Age Settlements</span></div>
+        <div class="scell g"><span class="sn">2000</span><span class="sl">BCE — Kintampo Culture</span></div>
+        <div class="scell r"><span class="sn">500+</span><span class="sl">Kintampo Sites Excavated</span></div>
+      </div>
+    </div>
+
+    <div class="orn">✦ · ✦ · ✦</div>
+
+    <!-- GHANA EMPIRE SECTION -->
+    <div class="rv">
+      <span class="slbl y">✦ The Ancient Ghana Empire — Wagadu</span>
+      <div class="g2">
+        <div>
+          <h2 class="sh2 y">Wagadu — <em>The First Great Empire</em></h2>
+          <p class="sp">The <strong>Ghana Empire</strong> (called Wagadu in Soninke) flourished from approximately <strong>300 CE to 1240 CE</strong> in modern southeastern Mauritania and western Mali. Though geographically distant, its name and legacy were deliberately chosen for the new nation in 1957 — a statement of ancestral pride and civilisational continuity.</p>
+          <p class="sp">Built by <strong>Soninke clans</strong> of Mande-speaking peoples, Wagadu controlled the trans-Saharan gold and salt trade with extraordinary sophistication. The word <em>"Ghana"</em> itself means <strong>"Warrior King"</strong> in Soninke. The 9th-century Arab geographer <strong>Al-Yaqubi</strong> described it as one of the three most organised states in the world.</p>
+          <p class="sp">Its capital <strong>Kumbi Saleh</strong> held an estimated 15,000–20,000 people — one of medieval Africa's greatest cities, divided into an Islamic merchant quarter and a traditional Soninke royal town. The empire began declining after the <strong>Almoravid invasion of 1076 CE</strong>, eventually absorbed by the Mali Empire in 1240 CE.</p>
+        </div>
+        <div>
+          <div class="imgf" style="height:300px;margin-bottom:14px;">
+          <img src="https://i.pinimg.com/1200x/5b/18/7e/5b187ed53b4f760dafece50770f7ef91.jpg" alt="">
+            <div class="icap">Ancient Ghana Empire (Wagadu), c. 700–1240 CE</div>
+            <div class="ibdg">300 CE – 1240 CE</div>
+          </div>
+          <div class="bq y">
+            <p>"The king of Ghana can put 200,000 warriors in the field, more than 40,000 armed with bow and arrow."</p>
+            <cite>— Al-Bakri, Cordoban Scholar, 1068 CE</cite>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- MIGRATION SECTION -->
+    <div class="section-intro rv">
+      <p>The formation of Ghana's kingdoms was driven by centuries of migration from multiple directions. <strong>The Mole-Dagbon peoples</strong> came from Lake Chad. <strong>Akan-speaking peoples</strong> moved southward from the declining Sahelian empires. <strong>Mande traders</strong> arrived from the Mali Empire seeking gold. <strong>Hausa merchants</strong> came from the Niger Bend seeking kola nuts. Ghana was never built by one people — it was built by many.</p>
+    </div>
+
+    <div class="g3 rv">
+      <div class="card r"><span class="card-ico">🧭</span><h3>The Mole-Dagbon Migration</h3><p>From east of Lake Chad, through Zamfara (Nigeria), through the Mali Empire's territory — the Mole-Dagbon peoples arrived in northern Ghana and founded the earliest centralised kingdoms: Dagbon, Mamprugu, and Nanun.</p></div>
+      <div class="card y"><span class="card-ico">🌿</span><h3>The Akan Forest Migration</h3><p>Akan-speaking peoples migrated southward from declining Sahelian empires into Ghana's forest zones, carrying matrilineal clan structures and gold knowledge. Their founding state — Bonoman — became the mother of all Akan kingdoms.</p></div>
+      <div class="card g"><span class="card-ico">📿</span><h3>Mande Islamic Traders</h3><p>In the 14th century, traders from the Mali Empire reached northern Ghana seeking gold. They established commercial hubs, brought Islamic literacy, scholarship, and commercial networks linking Ghana to the Mediterranean world.</p></div>
+    </div>
+
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <div class="pgnav"><div></div><button class="pgnbtn" onclick="gp('kingdoms')"><div style="text-align:right"><span class="pgnlbl">Next Chapter</span><span class="pgntitle">The Kingdoms</span></div><span class="pgnarr R">→</span></button></div>
+  <footer><div class="ft-brand">Ghana Historical</div><div class="ft-sub">The Complete National Journey</div><div class="ft-motto">"Freedom and Justice"</div><div class="ft-links"><a onclick="gp('home')">Home</a><a onclick="gp('kingdoms')">Kingdoms →</a></div></footer>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  PAGE II — THE KINGDOMS
+════════════════════════════════════════════════════ -->
+<div class="pg" id="kingdoms">
+  <div class="pghero y">
+    <div class="phnum">II</div>
+    <div>
+      <span class="ph-tag">Chapter Two · All Kingdoms · 1000 CE — 1902</span>
+      <h1>The <em>Kingdoms</em> of Ghana</h1>
+      <p class="ph-sub">Not one empire but many — a constellation of powerful, sophisticated states. The Northern Kingdoms, the Akan Forest Empires, and the Coastal Peoples. Every one is given the full treatment here.</p>
+    </div>
+  </div>
+
+  <div class="marq my">
+    <div class="marq-in">
+      <span>Dagbon</span><span class="dot">◆</span><span>Mamprugu</span><span class="dot">◆</span><span>Gonja</span><span class="dot">◆</span><span>Wala</span><span class="dot">◆</span><span>Bonoman</span><span class="dot">◆</span><span>Denkyira</span><span class="dot">◆</span><span>Ashanti Empire</span><span class="dot">◆</span><span>Akwamu</span><span class="dot">◆</span><span>Fante</span><span class="dot">◆</span><span>Ga-Adangbe</span><span class="dot">◆</span><span>Ewe States</span><span class="dot">◆</span><span>Akyem</span><span class="dot">◆</span>
+      <span>Dagbon</span><span class="dot">◆</span><span>Mamprugu</span><span class="dot">◆</span><span>Gonja</span><span class="dot">◆</span><span>Wala</span><span class="dot">◆</span><span>Bonoman</span><span class="dot">◆</span><span>Denkyira</span><span class="dot">◆</span><span>Ashanti Empire</span><span class="dot">◆</span><span>Akwamu</span><span class="dot">◆</span><span>Fante</span><span class="dot">◆</span><span>Ga-Adangbe</span><span class="dot">◆</span><span>Ewe States</span><span class="dot">◆</span><span>Akyem</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <div class="pgb">
+
+    <div class="section-intro rv">
+      <p>The history of pre-colonial Ghana is the history of <strong>dozens of kingdoms and peoples</strong> — each sovereign, each with its own constitution, traditions, and worldview. <strong>No single kingdom can represent them all.</strong> The Mole-Dagbon states, the savannah kingdoms, the Akan forest empires, the coastal confederacies — all are Ghana's story. All deserve their full telling.</p>
+    </div>
+
+    <!-- ══ NORTHERN KINGDOMS ══ -->
+    <div class="rv"><span class="slbl r">✦ Part One — The Northern Kingdoms: Ghana's Oldest Thrones</span></div>
+
+    <div class="funfact rv">
+      <span class="funfact-label">Key Fact</span>
+      <p>The northern kingdoms were founded by Mole-Dagbon peoples migrating from east of Lake Chad. They are the earliest centralised polities in modern Ghana's territory — established before the Akan forest kingdoms existed.</p>
+    </div>
+
+    <div class="kb ky open rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🏰</span>
+        <div class="kb-meta"><h4>Kingdom of Dagbon — Ghana's Oldest Surviving Kingdom</h4><div class="kb-per">c. 11th–13th Century CE — Present · Founded by Naa Gbewaa from Lake Chad origins</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp"><strong>Dagbon is the oldest surviving centralised political kingdom in modern Ghana</strong> and one of the most historically significant in West Africa. Its founding lineage traces to <strong>Naa Gbewaa</strong>, whose ancestry extends to the legendary warrior Tohazhie (the Red Hunter), journeying from east of <strong>Lake Chad</strong>, through Zamfara in modern northern Nigeria, through the Mali Empire's territory, before arriving in the savannah landscapes of what is now the Northern and North East Regions.</p>
+        <p class="sp">The pre-Gbewaa Dagomba — the <strong>Dagbon Sablisi</strong> (aboriginal Dagombas) — lived in decentralised communities governed by <strong>Tindaanima</strong> (earth priests) who mediated between the living, the ancestors, and the earth gods. Their traditions — the <strong>Bugum Chugu (Fire Festival)</strong>, the Gungong drum, the Zhem dance — predate even the formal kingdom. Naa Gbewaa centralised these communities between the <strong>11th and 15th centuries CE</strong>.</p>
+        <p class="sp">Dagbon's intellectual achievements are extraordinary. Under <strong>Naa Zanjina</strong> (c. late 17th century) — Dagbon's first Muslim ruler, who defeated the Gonja at Sang — Islamic scholarship flourished magnificently. In <strong>1700 CE</strong>, the <strong>University of Moliyili</strong> was established: one of West Africa's earliest institutions of higher learning, with a hierarchical scholarly system training graduates in Islamic jurisprudence, medicine, mathematics, and rhetoric. Dagbon also <strong>pioneered a writing system</strong> before European arrival.</p>
+        <p class="sp">Remarkably, <strong>Dagbon is one of the few kingdoms in Africa where royal titles are formally reserved for women.</strong> Dagomba women ascend to positions of traditional authority, rule with male subjects, and own royal land. The kingdom's daughter <strong>Yennenga</strong> — warrior-princess and horseback rider — is the legendary "mother" of the Mossi kingdoms, constituting nearly half of modern Burkina Faso's population. Dagbon fiercely resisted the slave trade, preferring commodity commerce over human beings.</p>
+        <p class="sp">Today, <strong>Yaa Naa Abubakari Mahama</strong> (elected January 18, 2019) rules from Yendi. The kingdom's ancient festivals — Damba, Guinea Fowl Festival, Fire Festival — continue with extraordinary vitality. A thousand years of continuous royal tradition breathes in this place.</p>
+        <div class="bq y" style="margin-top:20px;"><p>"Dagbon pioneered Ghana's earliest learning institutions, including a university town, and a writing system prior to European arrival."</p><cite>— Wikipedia: History of Ghana</cite></div>
+      </div></div>
+    </div>
+
+    <div class="kb kr rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">👑</span>
+        <div class="kb-meta"><h4>Kingdom of Mamprugu — The Senior Northern Throne</h4><div class="kb-per">c. 13th–15th Century CE — Present · Upper East Region · The Nayiri's ancient realm</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">Mamprugu shares its founding lineage directly with Dagbon — both descend from <strong>Naa Gbewaa</strong>. After Gbewaa's descendants established dominion, the territory was divided among his sons: one branch created Dagbon to the south, another founded Mamprugu in what is now the <strong>Upper East Region</strong>, with its capital at <strong>Nalerigu</strong>. The <strong>Nayiri</strong> (paramount chief) is considered the spiritual senior of all Mole-Dagbon kingdoms — his title came into being at the same founding moment as those of the Yaa Naa and Bimbilla Naa.</p>
+        <p class="sp">Mamprugu sat at a vital junction of trans-Saharan trade routes. <strong>Gold from the south, salt from the Sahara, kola nuts moving north</strong> — all flowed through Mamprusi territory and were taxed, funding a sophisticated royal court and military. Like Dagbon, Mamprugu was profoundly shaped by Islamic scholarship through sustained commercial contact. Muslim scribes, healers, and judges became integral to court administration.</p>
+        <p class="sp">Mamprugu signed treaties with the British as part of the <strong>Northern Territories Protectorate in 1889</strong> — among the last regions formally incorporated into colonial administration. The British invested almost nothing in the Northern Territories, recognising only their strategic buffer value, which condemned the region to structural underdevelopment lasting to the present day. The Nayiri continues to rule from Nalerigu, maintaining one of Ghana's oldest unbroken royal traditions.</p>
+      </div></div>
+    </div>
+
+    <div class="kb kg rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🌙</span>
+        <div class="kb-meta"><h4>Gonja Kingdom (Ngbanyito) — The Mande Conquerors of the Savannah</h4><div class="kb-per">c. Early 17th Century CE — Present · Northern/Savannah Region · Founded by Ndewura Jakpa</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">Founded in the <strong>early 17th century</strong> by <strong>Ndewura Jakpa</strong>, a Mande-speaking military leader from the western Sudan who led conquest campaigns across the central savannah corridor. Unlike the Mole-Dagbon kingdoms, Gonja was built through military conquest, with a Mande ruling class imposed upon existing populations. The <strong>Yagbonwura</strong> (paramount chief) rules from Damongo.</p>
+        <p class="sp">Gonja's rulers underwent profound cultural transformation — they came to speak the languages of their subjects, blending culturally even while maintaining political supremacy. The kingdom was <strong>deeply Islamicised from its founding</strong>: Jakpa himself was Muslim, and Muslim traders, scholars, and administrators were central to Gonja's identity. Trans-Saharan trade routes running through Gonja brought great wealth — gold, kola nuts, cloth, and livestock moved through Gonja markets.</p>
+        <p class="sp">By the <strong>mid-18th century</strong>, the Asante under Opoku Ware I brought Gonja under suzerainty through military force, requiring annual tribute of enslaved people, cattle, and cloth. Gonja entered the <strong>Northern Territories Protectorate in 1898–1901</strong>. The Yagbonwura remains one of Ghana's most senior traditional rulers — presiding over a kingdom that has maintained its identity for over four centuries.</p>
+      </div></div>
+    </div>
+
+    <div class="kb ky rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🕌</span>
+        <div class="kb-meta"><h4>Wala Kingdom — Five Centuries of Islamic Scholarship</h4><div class="kb-per">c. 15th Century CE — Present · Upper West Region · The Wa Na's ancient domain</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">In the far northwest of Ghana, the <strong>Wala Kingdom</strong> was established in the <strong>15th century CE</strong> by Mande-speaking leaders from the Sahelian trading world. The Wala people — a fusion of Dagaaba, Mande, and other groups — built a kingdom where the <strong>Wa Na</strong> exercised both political and Islamic spiritual authority. Arab and Sudanese scholars from Timbuktu, Hausaland, and Egypt established mosques and schools here.</p>
+        <p class="sp">The <strong>Wa Naa Palace and Mosque</strong> — built in the distinctive Sudano-Sahelian mud-brick style — stands as one of Ghana's most important historical monuments, housing a tradition of Quranic education spanning <strong>five unbroken centuries</strong>. The kingdom signed agreements with the British in <strong>1889</strong>. The Wa Na rules today, presiding over a community where Islamic faith, Dagaaba tradition, and modern Ghanaian identity coexist with extraordinary grace.</p>
+      </div></div>
+    </div>
+
+    <div class="orn">✦ · ✦ · ✦</div>
+
+    <!-- ══ AKAN KINGDOMS ══ -->
+    <div class="rv"><span class="slbl g">✦ Part Two — The Akan Forest Kingdoms: Gold, Power & Constitutional Genius</span></div>
+
+    <div class="section-intro rv" style="background:var(--green2);">
+      <p>All Akan kingdoms trace their roots to a single mother-state — <strong>Bonoman (Bono State)</strong>. From this root emerged Denkyira, Ashanti, Akwamu, Akyem, Fante, Adansi, and a dozen more. Their economy was built on <strong>gold</strong>. Their politics centred on the sacred <strong>stool</strong>. Their society was organised through <strong>matrilineal clans</strong> — unique in the patrilineal world around them.</p>
+    </div>
+
+    <div class="kb ky open rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🌳</span>
+        <div class="kb-meta"><h4>Bonoman (Bono State) — The Mother of All Akan Kingdoms</h4><div class="kb-per">c. 11th–13th Century CE — Present · Brong-Ahafo Region · The founding cradle</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp"><strong>Bonoman is the founding cradle of every Akan kingdom that ever existed.</strong> Founded around the <strong>11th to 13th century CE</strong> at Bono-Manso in modern Brong-Ahafo, Bonoman's major trading city <strong>Begho</strong> attracted Mali Empire caravans from around <strong>1100 CE</strong> — trading ivory, salt, leather, gold, kola nuts, cloth, and copper alloys. A market of continental significance operating centuries before any European arrived on the Gold Coast.</p>
+        <p class="sp">Bonoman established the fundamental institutions all subsequent Akan states would inherit: the <strong>matrilineal inheritance system</strong> (succession through the mother's line), the <strong>stool as symbol of chiefly authority</strong> and the repository of ancestral power, the <strong>Odwira festival</strong> of purification and ancestral honour, the division of society into matrilineal clans (abusua), and the constitutional principle that land belongs to the people, not the ruler.</p>
+        <p class="sp">From Bonoman's political template emerged: <strong>Adansi, Denkyira, Asante, Akyem, Akwamu, Kwahu, Fante, Nzema, Wassa</strong> — every major Akan state. The modern regions of Bono, Bono East, and Ahafo are literally named after this founding state. To understand Ghana's forest civilisation, you must begin at this root.</p>
+      </div></div>
+    </div>
+
+    <div class="kb kr rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">💎</span>
+        <div class="kb-meta"><h4>Denkyira Kingdom — The Gold Hegemon That Fell to Ashanti</h4><div class="kb-per">c. 17th Century — Conquered 1701 · Western North Region · Once taxed the early Ashanti</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">Before the Ashanti rose to dominance, <strong>Denkyira was the most powerful state in southern Ghana</strong>. Formed by migrants from the Bono state, Denkyira initially served as a vassal to Adanse, then fought its way to independence and launched its own expansionism — absorbing the early Ashanti clans, the Sefwi, and Adanse. By the <strong>late 17th century</strong>, Denkyira controlled the coastal gold trade routes and demanded annual tribute from surrounding states, including the Ashanti. This enforced subordination became the burning grievance that drove Osei Tutu I's unification project.</p>
+        <p class="sp">Denkyira's downfall came at the <strong>Battle of Feyiase in 1701</strong>, where Osei Tutu I's newly unified Ashanti armies annihilated Denkyira's forces. The defeat was total and permanent. The Ashanti seized Denkyira's relationships with European traders, including the critical relationship with the <strong>Dutch at Elmina Castle</strong>. The <strong>Assin Manso Slave River site</strong> — where enslaved people were washed before being marched to the coast — became a haunting symbol of this era's complicity in the slave trade.</p>
+      </div></div>
+    </div>
+
+    <div class="kb ky open rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">♛</span>
+        <div class="kb-meta"><h4>The Ashanti Empire (Asante) — The Greatest Kingdom in West Africa</h4><div class="kb-per">1680 CE — 1902 CE · Ashanti Region · Golden Stool, Kumasi, 5 Wars Against Britain</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp"><strong>The Asante Empire was the most powerful, sophisticated, and extensively documented indigenous state in Ghana's history.</strong> Founded around <strong>1680 CE</strong> by <strong>Osei Tutu I</strong> and his priest-statesman <strong>Okomfo Anokye</strong>, the founding act was the descent from the sky of the <strong>Golden Stool (Sika Dwa Kofi)</strong> — declared to contain the collective soul (<em>sunsum</em>) of the entire Ashanti people. No Asantehene would ever sit on it. It floated above human authority. This single act of inspired statecraft created a symbol so transcendent it could not be destroyed even by British artillery.</p>
+        <p class="sp">The empire was built on a <strong>sophisticated constitutional foundation</strong>. Osei Tutu's Ashanti Constitution created a federal structure where tributary states retained internal autonomy, their chiefs received seats on the state council, and local customs were respected. This made expansion politically sustainable. Capital Kumasi — "under the Kum tree" — became one of West Africa's greatest cities. British envoy <strong>Thomas Bowdich (1817)</strong> described streets wider than Oxford Street, an elaborate orderly market, gold everywhere, and administration rivalling European capitals.</p>
+        <p class="sp">Under <strong>Opoku Ware I (1720–1750)</strong>, the empire <strong>tripled in size</strong> — subjugating Bono, Akyem, Sefwi, Tekyiman, and the northern kingdoms of Dagomba and Gonja, creating an empire spanning approximately 250,000 km². The empire maintained a specialised bureaucracy, professional military, diplomatic corps conducting written negotiations with multiple European powers simultaneously, and a cultural life of extraordinary richness — including the world-famous <strong>Kente weaving tradition</strong>, whose patterns encode historical meaning in cloth.</p>
+
+        <!-- Asantehenes -->
+        <h4 style="font-family:var(--ff-head);font-size:.95rem;font-weight:800;color:var(--gold2);margin:26px 0 18px;letter-spacing:.05em;text-transform:uppercase;">The Great Asantehenes</h4>
+        <div class="pcard y rv2"><div class="pavt y">♛</div><div class="pinfo"><h3>Osei Tutu I — The Founder</h3><span class="dt">r. c. 1680–1717</span><p>United the Akan clans, established Kumasi, created the Ashanti Constitution, and destroyed Denkyira at Feyiase (1701). His Odwira festival cemented national unity. Killed in 1717 in an Akyem ambush while crossing the Pra River — dying as the architect of what became the most powerful state in West African history.</p></div></div>
+        <div class="pcard r rv2"><div class="pavt r">⚔️</div><div class="pinfo"><h3>Opoku Ware I — The Conqueror</h3><span class="dt">r. 1720–1750</span><p>Extended the empire to three times its founding size through campaigns of military genius. Subjugated Bono, Akyem, Sefwi, and the northern kingdoms — creating an empire spanning what is now all of modern Ghana. Under his reign, Asante became the undisputed dominant power of West Africa.</p></div></div>
+        <div class="pcard y rv2"><div class="pavt y">📜</div><div class="pinfo"><h3>Osei Bonsu — The Diplomat</h3><span class="dt">r. 1804–1823</span><p>One of the greatest African statesmen of the 19th century. Conducted sophisticated written diplomacy with Britain, Holland, and Denmark — correspondence historians rank among the most complex political documents of the era. Positioned Asante as a power European nations were compelled to treat as equals. Defeated the Fante in 1816, reaching the Atlantic coast.</p></div></div>
+        <div class="pcard r rv2"><div class="pavt r">🔥</div><div class="pinfo"><h3>Yaa Asantewaa — The Last Warrior Queen</h3><span class="dt">c. 1840–1921 · Queen Mother of Ejisu</span><p>When Governor Hodgson demanded to sit on the Golden Stool, the male chiefs hesitated. Yaa Asantewaa rose: <em>"If you men of Ashanti will not go forward, then we will. We the women will. I shall call upon my fellow women. We will fight the white men until the last of us falls."</em> She commanded the War of the Golden Stool (1900). Captured and exiled to the Seychelles. But the Golden Stool was hidden — never surrendered. She died in exile in 1921. She won what mattered.</p></div></div>
+
+        <!-- Wars -->
+        <h4 style="font-family:var(--ff-head);font-size:.95rem;font-weight:800;color:var(--red2);margin:26px 0 16px;letter-spacing:.05em;text-transform:uppercase;">The Five Anglo-Ashanti Wars · 1823–1900</h4>
+        <div class="battleg">
+          <div class="bcard"><span class="b-yr">1823–1831 · First War</span><h4 class="b-h">The Death of MacCarthy</h4><p class="b-p">The Ashanti defeated and killed Governor MacCarthy at Nsamankow (1824), keeping his skull as a gold-rimmed drinking cup. A treaty favouring Ashanti ended the war.</p><span class="b-out win">Ashanti Victory</span></div>
+          <div class="bcard"><span class="b-yr">1863–1864 · Second War</span><h4 class="b-h">Sovereignty Reaffirmed</h4><p class="b-p">British advances stalled completely due to tropical disease and supply failures. The British withdrew. Ashanti sovereignty was confirmed for the second time.</p><span class="b-out win">Ashanti Victory</span></div>
+          <div class="bcard"><span class="b-yr">1873–1874 · Third War</span><h4 class="b-h">Kumasi Burns — Ashanti Rebuilds</h4><p class="b-p">General Wolseley burned Kumasi but could not sustain occupation. The Ashanti rebuilt their capital within years, emerging largely intact from the experience.</p><span class="b-out loss">British Pyrrhic Win</span></div>
+          <div class="bcard"><span class="b-yr">1895–1896 · Fourth War</span><h4 class="b-h">Prempeh I Exiled</h4><p class="b-p">Asantehene Prempeh I was publicly humiliated and exiled to the Seychelles. Ashanti became a British protectorate — but the Golden Stool was hidden and remained free.</p><span class="b-out loss">British Occupation</span></div>
+          <div class="bcard" style="grid-column:1/-1;"><span class="b-yr">1900 · Fifth War — The War of the Golden Stool</span><h4 class="b-h">The Stool That Could Never Be Conquered</h4><p class="b-p">Yaa Asantewaa's six-month uprising ended in military defeat. On January 1, 1902, the Ashanti Empire was formally annexed. But the Golden Stool — hidden in 1900 — was accidentally rediscovered in 1920 and formally returned to Kumasi. Britain was compelled to recognise it as sacrosanct. The Asante had won the only battle that truly mattered.</p><span class="b-out draw">Annexed — Soul Never Surrendered</span></div>
+        </div>
+      </div></div>
+    </div>
+
+    <!-- Coastal kingdoms -->
+    <div class="kb kg rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🌊</span>
+        <div class="kb-meta"><h4>Akwamu — The Kingdom That Captured a European Fort</h4><div class="kb-per">c. 16th–17th Century CE · Eastern Region · Empire from Accra to Dahomey</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">Akwamu created an empire stretching <strong>400 kilometres along the coast from Ouidah (Benin) to Winneba</strong> — one of West Africa's most ambitious coastal empires. By <strong>1500</strong>, Akwamu traded gold with Europeans at Elmina.</p>
+        <p class="sp">In <strong>1693</strong>, Akwamu warriors seized the Danish <strong>Fort Christiansborg</strong> — the fort that would later become Ghana's seat of government — and held it for <strong>one full year</strong>, demanding and receiving a substantial ransom before returning it. This extraordinary feat — an African kingdom capturing and ransoming a European colonial fortress — is one of the most under-celebrated stories in Ghanaian history. Akwamu demonstrates that the Gold Coast's early history was one of active resistance and sophisticated negotiation, not passive subjugation.</p>
+      </div></div>
+    </div>
+
+    <div class="kb kr rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🐠</span>
+        <div class="kb-meta"><h4>Fante Confederation — Writers of Africa's First Modern Constitution</h4><div class="kb-per">c. 17th Century CE — 1897 · Central Region · Constitutional pioneers</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">The Fante Confederation dominated Ghana's central coastline and in <strong>1871</strong> produced the <strong>Fante Confederation Constitution</strong> — one of the first written modern constitutions in African history. It established a national assembly, treasury, public schools, and a defence force. A sophisticated, self-determined blueprint for an independent African state. The British, alarmed by this organised African political initiative, suppressed the Confederation in <strong>1873</strong>.</p>
+        <p class="sp">But the Fante's intellectual legacy proved impossible to suppress. The lawyers, journalists, and doctors educated in Cape Coast's shadow became the <strong>intellectual engine of Ghana's nationalist movement</strong>. J.B. Danquah and J.E. Casely Hayford — both of Fante heritage — were the architects of the organisations that eventually forced British independence. The Fante tried to write themselves a free nation in 1871; their intellectual descendants achieved it in 1957.</p>
+      </div></div>
+    </div>
+
+    <div class="kb kg rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🌅</span>
+        <div class="kb-meta"><h4>Ga-Adangbe — Founders of Accra</h4><div class="kb-per">c. 14th–17th Century CE — Present · Greater Accra · Builders of the national capital</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">The <strong>Ga-Adangbe</strong> migrated westward from southwestern Nigeria, establishing their principal settlement at <strong>Ayawaso</strong> (Great Accra) in the interior hills. They organised initially through family heads (not chiefs), with real authority residing in traditional priests. Contact with Akan chieftaincy institutions later introduced formal chieftaincy into Ga political life.</p>
+        <p class="sp">The Ga suffered a devastating war with Akwamu in <strong>1677–1681</strong>, in which Ayawaso was destroyed. They eventually threw off Akwamu rule and settled along the coast — building the communities that would become modern Accra. The Ga's <strong>Homowo Festival</strong> — commemorating a historic famine survived through communal solidarity — is one of Ghana's most significant cultural events. "Homowo" means "to hoot at hunger." It is performed annually as a living connection to the deepest roots of the nation's capital.</p>
+      </div></div>
+    </div>
+
+    <div class="kb ky rv">
+      <div class="kb-hd" onclick="toggleKB(this)">
+        <span class="kb-ico">🏞️</span>
+        <div class="kb-meta"><h4>The Ewe — 120 States, the Great Escape from Notsie</h4><div class="kb-per">c. 17th Century CE — Present · Volta/Oti Regions · 120 independent states by 1600s</div></div>
+        <span class="kb-arr">▾</span>
+      </div>
+      <div class="kb-bd"><div class="kb-in">
+        <p class="sp">The Ewe people migrated from Ketu (Benin), settling at Tado (Togo) and finally at <strong>Notsie</strong> — a walled city in modern Togo. Their founding story of resistance lives in every Ewe: the tyrannical king <strong>Agorkorli</strong> used the walled city as a prison. The Ewe organised a covert resistance — secretly pouring water against a section of wall at night until it softened — then broke through one morning and dispersed to freedom in all directions. This story, performed annually in the <strong>Hogbetsotso Festival</strong>, has shaped Ewe identity for centuries.</p>
+        <p class="sp">By the <strong>17th century</strong>, Eweland comprised approximately <strong>120 independent states</strong>. In <strong>1956</strong>, a UN plebiscite determined the fate of British Togoland — <strong>58%</strong> voted to join the Gold Coast, and <strong>42%</strong> voted against. This colonial partition of the Ewe nation across international borders remains a historical reality that still resonates in Ghana's political life today.</p>
+      </div></div>
+    </div>
+
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <div class="pgnav">
+    <button class="pgnbtn" onclick="gp('origins')"><span class="pgnarr L">←</span><div><span class="pgnlbl">Previous</span><span class="pgntitle">Ancient Origins</span></div></button>
+    <button class="pgnbtn" onclick="gp('colonial')"><div style="text-align:right"><span class="pgnlbl">Next Chapter</span><span class="pgntitle">The Colonial Era</span></div><span class="pgnarr R">→</span></button>
+  </div>
+  <footer><div class="ft-brand">Ghana Historical</div><div class="ft-sub">The Complete National Journey</div><div class="ft-motto">"Freedom and Justice"</div><div class="ft-links"><a onclick="gp('home')">Home</a><a onclick="gp('origins')">← Origins</a><a onclick="gp('colonial')">Colonial →</a></div></footer>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  PAGE III — COLONIAL ERA
+════════════════════════════════════════════════════ -->
+<div class="pg" id="colonial">
+  <div class="pghero dark-r">
+    <div class="phnum">III</div>
+    <div>
+      <span class="ph-tag">Chapter Three · 1471 — 1947</span>
+      <h1>The <em>Colonial</em> Era</h1>
+      <p class="ph-sub">Four centuries of European presence — gold, slavery, systematic exploitation, and the slow, agonising birth of resistance. The darkest chapters in Ghana's story, told without flinching.</p>
+    </div>
+  </div>
+
+  <div class="pgb">
+
+    <div class="g2 rv">
+      <div>
+        <span class="slbl g">✦ First Contact — The Portuguese, 1471</span>
+        <h2 class="sh2 g">The Portuguese Arrive on <em>the Mine Coast</em></h2>
+        <p class="sp lead">In <strong>1471</strong>, Portuguese sailors reached the Gold Coast and encountered coastal traders adorned with extraordinary gold. They named the region <em>Costa da Mina</em> — the Mine Coast. In <strong>1482</strong>, on orders from King John II, <strong>Diogo de Azambuja</strong> arrived with 600 soldiers and 100 craftsmen to build <strong>São Jorge da Mina (Elmina Castle)</strong> — the first permanent European structure south of the Sahara. It was completed in twenty days using stones shipped from Lisbon.</p>
+        <p class="sp">By the <strong>16th century</strong>, the slave trade overtook gold as the primary commerce. Dutch, English, Danish, Swedish, and German traders joined the Portuguese. By the <strong>18th century</strong>, over <strong>50 European forts and castles</strong> lined Ghana's 560 km coastline — the most heavily fortified stretch of shore in world history. Built not for Ghana's benefit, but to protect European interests against each other and to facilitate the trafficking of human beings.</p>
+        <p class="sp">The slave trade was not only Atlantic. The internal market at <strong>Salaga</strong> in the Northern Region was one of West Africa's largest slave markets — captives seized in Saharan wars were bought and sold here, ravaging communities across Ghana's interior for over two centuries. This dimension of the slave trade is less known but equally devastating.</p>
+      </div>
+      <div>
+        <div class="photo-g">
+          <div class="imgf">
+           <img src="https://i.pinimg.com/1200x/92/31/8c/92318c560e60e419668b45296c7332ec.jpg" alt="">
+            <div class="icap">Cape Coast Castle — Colonial HQ</div>
+            <div class="ibdg">1653–1957</div>
+          </div>
+          <div class="imgf">
+            <img src="https://i.pinimg.com/736x/38/2f/ad/382fad1d1cc1c1df9fdf1bd28c6a9c56.jpg" alt="">
+            <div class="icap">Elmina, 1482</div>
+          </div>
+          <div class="imgf">
+            <img src="https://i.pinimg.com/736x/96/cc/11/96cc1176645b3c7bf1074fca16a90cee.jpg" alt="">
+            <div class="icap">The Dungeons Below</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- SLAVE TRADE -->
+    <div class="hband red-band rv">
+      <div class="hband-in">
+        <span class="slbl" style="color:var(--gold3);font-family:var(--ff-head);font-size:.62rem;font-weight:800;letter-spacing:.45em;text-transform:uppercase;display:block;margin-bottom:16px;">✦ The Transatlantic Slave Trade</span>
+        <h2 class="sh2" style="color:#fff;">Twelve Million Souls <em style="color:var(--gold3);">Stolen From Africa</em></h2>
+        <p class="sp on-dark">Between <strong>1500 and 1800 CE</strong>, an estimated <strong>12 million Africans</strong> were forcibly transported across the Atlantic. The Gold Coast was one of the most heavily raided regions. Cape Coast Castle's dungeons held up to <strong>1,000 people at a time</strong>, packed into dark unventilated chambers for weeks or months. Directly above the male dungeon stood the <strong>Governor's Church</strong> — Christianity worshipped immediately above the worst crime in history. Through the <strong>Door of No Return</strong>, captives descended to canoes and were rowed to slave ships. Former US President Barack Obama stood in that dungeon in 2009 and said: <em>"This is a reminder of the capacity of human beings to commit evil."</em></p>
+      </div>
+    </div>
+
+    <div class="sband rv">
+      <div class="sgrid">
+        <div class="scell r"><span class="sn">12M+</span><span class="sl">Enslaved Across the Atlantic</span></div>
+        <div class="scell y"><span class="sn">50+</span><span class="sl">European Forts on Ghana's Coast</span></div>
+        <div class="scell g"><span class="sn">400</span><span class="sl">Years of the Slave Trade</span></div>
+        <div class="scell r"><span class="sn">1807</span><span class="sl">British Abolition of Slave Trade</span></div>
+      </div>
+    </div>
+
+    <!-- British Colony -->
+    <div class="g2 rv" style="margin-top:60px;">
+      <div>
+        <span class="slbl y">✦ The Gold Coast Colony — 1874</span>
+        <h2 class="sh2 y">Britain Takes <em>Everything, Leaves Little</em></h2>
+        <p class="sp">In <strong>1874</strong>, after the Third Anglo-Ashanti War, Britain formally declared the <strong>Gold Coast Colony</strong>, with Accra as capital. Railways, telegraph lines, and roads were built — to extract resources, not to develop Ghana. By <strong>1902</strong>, all of modern Ghana was under British control: four distinct territories unified by imperial convenience, not Ghanaian will.</p>
+        <p class="sp"><strong>Tetteh Quarshie</strong>, a Ghanaian blacksmith, introduced cocoa from Fernando Po in <strong>1876</strong>. By the early 20th century, Ghana was the <strong>world's largest cocoa producer</strong>. Yet British marketing boards and fixed pricing ensured Ghanaian farmers received a fraction of their produce's value. The profits went to British firms and the colonial treasury. The British also invested <strong>radically unequally</strong>: the Asante and Fante south got railways and schools; the Northern Territories received almost nothing — creating a north-south inequality that persists today.</p>
+      </div>
+      <div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1844 — The Bond of 1844: Legal Foundation of Colonialism</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>British Commander Hill negotiated the <strong>Bond of 1844</strong> with Fante and coastal chiefs — obliging them to submit serious crimes to British jurisdiction. This seemingly modest document laid the legal foundation for all subsequent British colonisation. Its anniversary — <strong>March 6</strong> — was deliberately chosen as Ghana's independence date in 1957, symbolically closing the colonial chapter this bond had opened.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1896–1902 — Ashanti Subjugated, All Ghana Colonised</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>Asantehene Prempeh I was exiled to the Seychelles in 1896. After the War of the Golden Stool (1900), Ashanti was formally annexed on <strong>1 January 1902</strong>. The Northern Territories became a protectorate in 1901. For the first time, all of modern Ghana was under one administration — colonial. The Asantehene did not return to Kumasi until 1924.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1920s–1940s — The Rise of Nationalism</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p><strong>J.E. Casely Hayford</strong> founded the National Congress of British West Africa (1920). Pan-African ideas from <strong>Marcus Garvey</strong> and <strong>W.E.B. Du Bois</strong> electrified young Gold Coast intellectuals. In 1947, the <strong>UGCC</strong>, led by J.B. Danquah, demanded "self-government within the shortest possible time." They recruited <strong>Kwame Nkrumah</strong> as General Secretary. The countdown to independence had begun.</p></div></div>
+        </div>
+        <div class="imgf" style="height:260px;margin-top:14px;">
+         <img src="https://i.pinimg.com/1200x/5e/c9/82/5ec982e0033569ecce7fea06d845a39d.jpg" alt="">
+          <div class="icap">The British Gold Coast Colony, c. 1900</div>
+          <div class="ibdg">1874–1957</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="pullq rv">
+      <p>"The door of no return. Through this gate, millions of our ancestors walked into the ships that would take them forever from the land of their birth."</p>
+      <cite>— Inscription, Door of No Return, Cape Coast Castle</cite>
+    </div>
+
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <div class="pgnav">
+    <button class="pgnbtn" onclick="gp('kingdoms')"><span class="pgnarr L">←</span><div><span class="pgnlbl">Previous</span><span class="pgntitle">The Kingdoms</span></div></button>
+    <button class="pgnbtn" onclick="gp('freedom')"><div style="text-align:right"><span class="pgnlbl">Next Chapter</span><span class="pgntitle">Road to Freedom</span></div><span class="pgnarr R">→</span></button>
+  </div>
+  <footer><div class="ft-brand">Ghana Historical</div><div class="ft-sub">The Complete National Journey</div><div class="ft-motto">"Freedom and Justice"</div><div class="ft-links"><a onclick="gp('home')">Home</a><a onclick="gp('kingdoms')">← Kingdoms</a><a onclick="gp('freedom')">Freedom →</a></div></footer>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  PAGE IV — ROAD TO FREEDOM
+════════════════════════════════════════════════════ -->
+<div class="pg" id="freedom">
+  <div class="pghero dark-g">
+    <div class="phnum">IV</div>
+    <div>
+      <span class="ind-date">1957</span>
+      <span class="ph-tag">Chapter Four · 1947 — March 6, 1957</span>
+      <h1>Road to <em>Freedom</em></h1>
+      <p class="ph-sub">Ten electrifying years that shook a colony, moved a continent, and gave birth to the first free nation in sub-Saharan Africa.</p>
+    </div>
+  </div>
+
+  <div class="pgb">
+
+    <div class="g2 rv">
+      <div>
+        <span class="slbl y">✦ The Man Who Changed Everything</span>
+        <h2 class="sh2 y">Kwame Nkrumah — <em>Architect of African Liberation</em></h2>
+        <p class="sp lead"><strong>Francis Nwia Kofi Nkrumah</strong> was born on <strong>September 21, 1909</strong> in Nkroful, Western Region. He attended Achimota College, then sailed to the United States in <strong>1935</strong> — spending a decade at <strong>Lincoln University</strong> and the <strong>University of Pennsylvania</strong>, reading Marx, Lenin, Gandhi, Marcus Garvey, and W.E.B. Du Bois. He experienced American racial segregation first-hand. He understood that African freedom and Black liberation worldwide were one indivisible struggle.</p>
+        <p class="sp">In <strong>1945</strong>, he co-organised the historic <strong>5th Pan-African Congress in Manchester</strong> with Du Bois, Jomo Kenyatta, and I.T.A. Wallace-Johnson. India and Pakistan's independence in 1947 electrified the participants. When Nkrumah returned to Ghana in <strong>1947</strong> as UGCC Secretary-General, he was a revolutionary with a continental vision. His genius: understanding that independence would come not from elite petitions but from <strong>mass mobilisation</strong>. He travelled Ghana relentlessly by lorry, speaking at markets, churches, and school grounds. His slogan <strong>"Self-Government NOW"</strong> refused any further delay in human dignity.</p>
+      </div>
+      <div>
+        <div class="imgf" style="height:400px;margin-bottom:14px;">
+         <img src="https://i.pinimg.com/736x/0c/c2/21/0cc221ef247831bc3912f111649986f7.jpg" alt="">
+          <div class="icap">Dr. Kwame Nkrumah — First Prime Minister & President of Ghana</div>
+          <div class="ibdg">1909–1972</div>
+        </div>
+        <div class="bq g"><p>"Our independence is meaningless unless it is linked up with the total liberation of Africa."</p><cite>— Kwame Nkrumah, March 6, 1957</cite></div>
+      </div>
+    </div>
+
+    <!-- INDEPENDENCE TIMELINE -->
+    <div class="orn">✦ · ✦ · ✦</div>
+    <div class="rv"><span class="slbl r">✦ The Decade of Liberation — Year by Year</span></div>
+
+    <div id="indTL">
+      <div class="tl-item"><div class="tl-yr r">1947</div><div class="tl-dot r"></div><div class="tl-body"><div class="tl-h">Nkrumah Returns — The Fire Is Lit</div><p class="tl-p">Arrives as UGCC Secretary-General to thunderous welcome. Within months he has transformed it from an elite lawyers' club into a mass movement, personally visiting every district, establishing branches everywhere. He registers members in hundreds of thousands. The British Governor writes home that he is "a dangerous agitator."</p></div></div>
+      <div class="tl-item"><div class="tl-yr y">1948</div><div class="tl-dot y"></div><div class="tl-body"><div class="tl-h">The Accra Riots — The Empire's Facade Cracks</div><p class="tl-p">On February 28, 1948, British police kill three World War II veterans — <strong>Sergeant Adjetey, Corporal Attipoe, and Private Odartey Lamptey</strong> — marching on Christiansborg Castle. Accra erupts. 29 dead, 237 injured. Nkrumah and the "Big Six" are imprisoned. The Watson Commission rules the Burns Constitution was "outmoded at birth." The legitimacy of colonial rule has collapsed.</p></div></div>
+      <div class="tl-item"><div class="tl-yr g">1949</div><div class="tl-dot g"></div><div class="tl-body"><div class="tl-h">The Convention People's Party is Born</div><p class="tl-p">Breaking from the conservative UGCC, Nkrumah founds the <strong>CPP</strong> — Ghana's first true mass political party. His motto: <em>"Forward Ever, Backward Never."</em> Strikes, boycotts, and the irresistible energy of an awakened people become his weapons.</p></div></div>
+      <div class="tl-item"><div class="tl-yr r">1950</div><div class="tl-dot r"></div><div class="tl-body"><div class="tl-h">"Positive Action" — Imprisoned, Then Elected</div><p class="tl-p">Nkrumah launches a nationwide general strike. The British imprison him. When 1951 elections are held, the CPP wins a landslide. Nkrumah wins his seat by <strong>22,780 votes while still in jail</strong>. The British Governor drives to the prison to release him and invite him to form a government. History has spoken.</p></div></div>
+      <div class="tl-item"><div class="tl-yr y">1956</div><div class="tl-dot y"></div><div class="tl-body"><div class="tl-h">Independence is Agreed — The Date Set</div><p class="tl-p">On September 18, 1956, Britain agrees to grant independence on <strong>March 6, 1957</strong> — the 113th anniversary of the Bond of 1844. The new nation will be named Ghana — declaring to the world that this is an ancient people reclaiming their dignity.</p></div></div>
+      <div class="tl-item"><div class="tl-yr r">1957</div><div class="tl-dot r"></div><div class="tl-body"><div class="tl-h">MARCH 6 — "GHANA, YOUR BELOVED COUNTRY IS FREE FOREVER!"</div><p class="tl-p">At midnight before <strong>100,000 people</strong>, the Union Jack is lowered and Ghana's flag rises for the first time. Nkrumah, wearing prison clothes as tribute to all who suffered, speaks words heard around the world. US Vice President Nixon, India's Nehru, dignitaries from everywhere attend. Within a decade, <strong>more than 30 African nations</strong> follow Ghana's example. The continent is changed forever.</p></div></div>
+    </div>
+
+    <!-- FLAG DISPLAY -->
+    <div class="rv" style="text-align:center;margin:60px 0;">
+      <div class="ind-flag"><div class="if-r"></div><div class="if-y"><span class="if-s">★</span></div><div class="if-g"></div></div>
+      <p style="font-family:var(--ff-head);font-size:.58rem;font-weight:600;letter-spacing:.26em;color:var(--muted);text-transform:uppercase;margin-top:14px;">
+        <span style="color:var(--red);">Red</span> — Blood of Independence &nbsp;·&nbsp; <span style="color:var(--gold2);">Gold</span> — Mineral Wealth &nbsp;·&nbsp; <span style="color:var(--green);">Green</span> — Forests &nbsp;·&nbsp; ★ — African Freedom<br><br>
+        Designed by <strong style="color:var(--ink);">Mrs. Theodosia Salome Okoh, 1957</strong>
+      </p>
+    </div>
+
+    <div class="sband rv">
+      <div class="sgrid">
+        <div class="scell r"><span class="sn">1st</span><span class="sl">Sub-Saharan African Independence</span></div>
+        <div class="scell y"><span class="sn">30+</span><span class="sl">Nations Inspired in One Decade</span></div>
+        <div class="scell g"><span class="sn">100K</span><span class="sl">People at Midnight Ceremony</span></div>
+        <div class="scell r"><span class="sn">1960</span><span class="sl">Republic Declared by Referendum</span></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <div class="pgnav">
+    <button class="pgnbtn" onclick="gp('colonial')"><span class="pgnarr L">←</span><div><span class="pgnlbl">Previous</span><span class="pgntitle">The Colonial Era</span></div></button>
+    <button class="pgnbtn" onclick="gp('modern')"><div style="text-align:right"><span class="pgnlbl">Next Chapter</span><span class="pgntitle">Modern Ghana</span></div><span class="pgnarr R">→</span></button>
+  </div>
+  <footer><div class="ft-brand">Ghana Historical</div><div class="ft-sub">The Complete National Journey</div><div class="ft-motto">"Freedom and Justice"</div><div class="ft-links"><a onclick="gp('home')">Home</a><a onclick="gp('colonial')">← Colonial</a><a onclick="gp('modern')">Modern →</a></div></footer>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  PAGE V — MODERN GHANA
+════════════════════════════════════════════════════ -->
+<div class="pg" id="modern">
+  <div class="pghero multi">
+    <div class="phnum">V</div>
+    <div>
+      <span class="ph-tag">Chapter Five · 1957 — Present</span>
+      <h1>Modern <em>Ghana</em></h1>
+      <p class="ph-sub">Independence, coups, economic turbulence, democratic rebirth, oil discovery, and the emergence of Africa's most admired democracy — the unfiltered story of a resilient nation.</p>
+    </div>
+  </div>
+
+  <div class="pgb">
+
+    <div class="g2 rv">
+      <div>
+        <span class="slbl y">✦ Nkrumah's Ghana — The Dream & The Fall</span>
+        <h2 class="sh2 y">Building a Modern Nation <em>From Scratch</em></h2>
+        <p class="sp lead">Independence arrived with ambitions of almost impossible scale. Nkrumah launched the <strong>Volta River Project</strong> — the <strong>Akosombo Dam</strong>, completed in <strong>1965</strong>, created <strong>Lake Volta</strong>: at completion the largest man-made lake in the world by surface area (8,502 km²). It powered Ghana's cities and supplied electricity to Togo and Benin — but at enormous human cost: <strong>80,000 people from 700 communities</strong> were displaced, their villages drowned.</p>
+        <p class="sp">Nkrumah built universities, hospitals, highways, and schools. He made Ghana the <strong>intellectual headquarters of Pan-African liberation</strong> — hosting freedom fighters from across the continent, founding the Organisation of African Unity. But in <strong>1964</strong>, he made Ghana a one-party state with himself as president for life. The <strong>Preventive Detention Act</strong> imprisoned political opponents. The man who had embodied liberation was becoming the thing he had fought against.</p>
+      </div>
+      <div>
+        <div class="imgf" style="height:280px;margin-bottom:14px;">
+         <img src="https://i.pinimg.com/736x/7f/e6/28/7fe62808753dfd3ad236397dd48b5685.jpg" alt="">
+          <div class="icap">Lake Volta — World's Largest Man-Made Lake (1965)</div>
+          <div class="ibdg">8,502 km²</div>
+        </div>
+        <div class="imgf" style="height:180px;">
+         <img src="https://i.pinimg.com/1200x/18/04/0c/18040c24f2338950c6732d8c1d398260.jpg" alt="">
+          <div class="icap">Accra — Capital City of Modern Ghana</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="sband rv">
+      <div class="sgrid">
+        <div class="scell r"><span class="sn">1966</span><span class="sl">First Military Coup (CIA-Backed)</span></div>
+        <div class="scell y"><span class="sn">8</span><span class="sl">Governments 1957–1992</span></div>
+        <div class="scell g"><span class="sn">1992</span><span class="sl">Multi-Party Democracy Restored</span></div>
+        <div class="scell r"><span class="sn">2000</span><span class="sl">First Peaceful Power Transfer</span></div>
+      </div>
+    </div>
+
+    <div class="orn">✦ · ✦ · ✦</div>
+
+    <!-- COUPS & DEMOCRACY -->
+    <div class="g2 rv">
+      <div>
+        <span class="slbl r">✦ The Years of Turbulence</span>
+        <h2 class="sh2 r">Coups, Crisis &amp; <em>The Long Road Back</em></h2>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1966 — The CIA-Backed Coup: Nkrumah Overthrown</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>On <strong>24 February 1966</strong>, while Nkrumah was on a peace mission to Hanoi, the <strong>National Liberation Council</strong> seized power. CIA involvement is extensively documented in declassified US files — American intelligence, alarmed by Nkrumah's socialist policies and support for African liberation movements, actively worked to undermine his government. Nkrumah never returned to Ghana, dying in exile in Romania in <strong>1972</strong>. One of Africa's great political tragedies.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1966–1979 — A Cycle of Coups</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>Elected Prime Minister <strong>Kofi Busia</strong> (1969) was overthrown by <strong>Colonel Acheampong</strong> (1972), who was deposed by <strong>General Akuffo</strong> (1978). The economy was in ruins — hyperinflation, corruption, shortages. The beacon of African independence seemed trapped in endless military misrule.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1979 — Jerry Rawlings and the "House Cleaning"</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>Flight Lieutenant <strong>Jerry John Rawlings</strong> seized power on June 4, 1979, executed three former heads of state, handed power to elected President Limann, then staged a second coup on <strong>December 31, 1981</strong>. His <strong>PNDC</strong> ruled by decree for eleven years, implementing painful IMF structural adjustment that stabilised the economy at severe social cost.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>1992 — Democracy's Second Birth</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>Under sustained pressure, Rawlings organised a <strong>constitutional referendum in 1992</strong>, restoring multi-party democracy. He won legitimately in 1992 and 1996. When <strong>John Kufuor</strong> defeated Rawlings's chosen successor in 2000, Ghana achieved its <strong>first-ever peaceful inter-party transfer of power</strong>. International observers declared it a model for Africa. Ghana has maintained this record through ten peaceful elections with no military intervention since 1981.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>2007 — Oil Discovery & 50th Anniversary</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>On Ghana's 50th independence anniversary, commercial oil was discovered in the offshore <strong>Jubilee Field</strong> — estimated <strong>3 billion barrel reserves</strong>. A new economic chapter opened on the same year Ghana celebrated as Africa's democratic model.</p></div></div>
+        </div>
+        <div class="acc">
+          <div class="acc-hd" onclick="toggleAcc(this)"><h4>2019 — The Year of Return</h4><span class="acc-arr">▾</span></div>
+          <div class="acc-bd"><div class="acc-bdi"><p>Ghana declared the <strong>"Year of Return"</strong> — inviting the global African diaspora home, 400 years after the first enslaved Africans arrived in the Americas. Hundreds of thousands came from the US, Caribbean, UK, and beyond. A profound act of continental healing. The successor programme, <strong>"Beyond the Return,"</strong> continues this decade-long invitation.</p></div></div>
+        </div>
+      </div>
+      <div>
+        <div class="imgf" style="height:340px;margin-bottom:14px;">
+         <img src="https://i.pinimg.com/736x/f8/27/81/f82781c778896cf9f6a536945773aca5.jpg" alt="">
+          <div class="icap">Black Star Square — Accra, Ghana</div>
+          <div class="ibdg">Since 1957</div>
+        </div>
+        <div class="hband gold-band rv">
+          <h3 style="font-family:var(--ff-head);font-size:.95rem;font-weight:800;color:var(--black);margin-bottom:10px;letter-spacing:.05em;text-transform:uppercase;">Ghana Today</h3>
+          <p style="font-family:var(--ff-body);font-size:.97rem;line-height:1.88;color:rgba(26,14,6,.82);">Ghana is consistently ranked among Africa's most stable democracies. In <strong>December 2024</strong>, John Mahama won Ghana's tenth peaceful election. Free press. Independent judiciary. No coup since 1981. Growing tech economy. The Gold Coast is golden again — and this time, the gold belongs to Ghana.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- IMAGE GALLERY -->
+    <div class="rv" style="margin-top:64px;">
+      <span class="slbl y">✦ Ghana Through the Lens</span>
+      <div class="gstrip" style="margin-top:20px;">
+        <div class="imgf"><img src="https://i.pinimg.com/1200x/7f/cf/d0/7fcfd09dc17ab963af5fbd1c79d3d537.jpg" alt=""><div class="icap">Kente Cloth</div></div>
+        <div class="imgf"><img src="https://i.pinimg.com/1200x/49/f3/34/49f334ee9b986d8143f27a69d83dc2b9.jpg" alt=""><div class="icap">Manhyia Palace, Kumasi</div></div>
+        <div class="imgf"><img src="https://i.pinimg.com/736x/d6/59/93/d65993d6c8922625492ed4fb778782a7.jpg" alt=""><div class="icap">Wli Waterfalls</div></div>
+        <div class="imgf"><img src="https://i.pinimg.com/1200x/fc/cf/f7/fccff73a297b7c73c81a02700ca4a155.jpg" alt=""><div class="icap">Lake Bosumtwi</div></div>
+        <div class="imgf"><img src="https://i.pinimg.com/1200x/6e/89/3d/6e893de2346e74ad573eb1443daede0a.jpg" alt=""><div class="icap">Independence Square</div></div>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <div class="pgnav">
+    <button class="pgnbtn" onclick="gp('freedom')"><span class="pgnarr L">←</span><div><span class="pgnlbl">Previous</span><span class="pgntitle">Road to Freedom</span></div></button>
+    <button class="pgnbtn" onclick="gp('map')"><div style="text-align:right"><span class="pgnlbl">Explore</span><span class="pgntitle">Interactive Map</span></div><span class="pgnarr R">→</span></button>
+  </div>
+  <footer><div class="ft-brand">Ghana Historical</div><div class="ft-sub">The Complete National Journey</div><div class="ft-motto">"Freedom and Justice"</div><div class="ft-links"><a onclick="gp('home')">Home</a><a onclick="gp('freedom')">← Freedom</a><a onclick="gp('map')">Map →</a></div></footer>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  MAP PAGE
+════════════════════════════════════════════════════ -->
+<div class="pg" id="map">
+  <div class="pghero g">
+    <div class="phnum" style="font-size:clamp(4rem,11vw,8rem);letter-spacing:.1em;">MAP</div>
+    <div>
+      <span class="ph-tag">Interactive Historical Map · All Eras · All Regions</span>
+      <h1>Ghana <em>Through the Ages</em></h1>
+      <p class="ph-sub">Click any glowing marker to reveal the complete history of that location. 10 historically significant sites spanning all eras of Ghana's national journey.</p>
+    </div>
+  </div>
+
+  <div style="padding:48px 56px 0;">
+    <div class="map-wrap">
+      <div class="map-l">
+        <div class="map-ctrls">
+          <button class="mc" onclick="zM(1.2)">+</button>
+          <button class="mc" onclick="zM(.84)">−</button>
+          <button class="mc" onclick="rM()" style="font-size:.62rem;">⌂</button>
+        </div>
+        <svg id="ghSVG" viewBox="0 0 440 580" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:360px;overflow:visible;"> 
+          <defs>
+            <radialGradient id="gF" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="rgba(0,107,63,.22)"/>
+              <stop offset="60%" stop-color="rgba(0,107,63,.08)"/>
+              <stop offset="100%" stop-color="rgba(0,107,63,.02)"/>
+            </radialGradient>
+          </defs>
+          <!-- Sea -->
+          <rect x="0" y="528" width="440" height="52" fill="rgba(70,130,180,.18)"/>
+          <text x="220" y="558" fill="rgba(70,130,180,.4)" font-family="serif" font-size="10" text-anchor="middle" font-style="italic" letter-spacing="2">Gulf of Guinea</text>
+          <!-- Neighbours -->
+          <text x="220" y="18" fill="rgba(100,80,40,.4)" font-family="serif" font-size="9" text-anchor="middle" letter-spacing="3" font-style="italic">BURKINA FASO</text>
+          <text x="22" y="290" fill="rgba(100,80,40,.3)" font-family="serif" font-size="8" text-anchor="middle" letter-spacing="2" font-style="italic" transform="rotate(-90,22,290)">CÔTE D'IVOIRE</text>
+          <text x="422" y="290" fill="rgba(100,80,40,.3)" font-family="serif" font-size="8" text-anchor="middle" letter-spacing="2" font-style="italic" transform="rotate(90,422,290)">TOGO</text>
+          <!-- Ghana outline -->
+          <path d="M95,32 L115,26 L145,24 L185,22 L225,20 L268,22 L305,24 L335,28 L358,26 L375,30 L388,38 L393,54 L396,74 L399,96 L402,120 L404,145 L406,170 L405,195 L403,220 L401,244 L399,265 L402,283 L404,302 L402,325 L400,348 L398,370 L395,392 L391,415 L386,436 L380,456 L373,474 L364,491 L353,507 L342,520 L332,530 L318,530 L298,532 L276,534 L254,534 L232,532 L210,529 L190,524 L174,518 L163,504 L154,488 L146,472 L140,454 L134,435 L128,414 L123,392 L118,368 L114,344 L111,319 L109,293 L107,267 L105,241 L103,215 L101,189 L99,163 L97,137 L96,111 L96,85 L95,60 Z"
+            fill="url(#gF)" stroke="rgba(0,107,63,.55)" stroke-width="1.8" stroke-linejoin="round"/>
+          <!-- Region dividers -->
+          <path d="M100,183 Q220,178 404,188" fill="none" stroke="rgba(0,107,63,.12)" stroke-width="1" stroke-dasharray="6 4"/>
+          <path d="M103,303 Q220,298 401,308" fill="none" stroke="rgba(0,107,63,.12)" stroke-width="1" stroke-dasharray="6 4"/>
+          <path d="M108,415 Q220,408 390,418" fill="none" stroke="rgba(0,107,63,.12)" stroke-width="1" stroke-dasharray="6 4"/>
+          <!-- Region labels -->
+          <text x="230" y="108" fill="rgba(60,100,60,.4)" font-family="serif" font-size="9" text-anchor="middle" font-style="italic" letter-spacing="2">NORTHERN</text>
+          <text x="230" y="248" fill="rgba(60,100,60,.4)" font-family="serif" font-size="9" text-anchor="middle" font-style="italic" letter-spacing="2">BRONG-AHAFO</text>
+          <text x="230" y="365" fill="rgba(206,17,38,.3)" font-family="serif" font-size="9" text-anchor="middle" font-style="italic" letter-spacing="2">ASHANTI</text>
+          <text x="230" y="478" fill="rgba(0,107,63,.35)" font-family="serif" font-size="9" text-anchor="middle" font-style="italic" letter-spacing="2">COASTAL</text>
+          <!-- Volta River -->
+          <path d="M338,28 Q348,90 342,160 Q334,230 325,300 Q315,365 310,440 Q305,480 308,528" fill="none" stroke="rgba(70,130,180,.3)" stroke-width="2.5" stroke-linecap="round"/>
+          <text x="346" y="240" fill="rgba(70,130,180,.4)" font-family="serif" font-size="8" font-style="italic" transform="rotate(5,346,240)">Volta R.</text>
+          <!-- Trade routes -->
+          <path d="M240,370 Q190,280 175,80" fill="none" stroke="rgba(212,160,23,.2)" stroke-width="1" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-180" dur="14s" repeatCount="indefinite"/></path>
+          <path d="M240,370 Q300,440 305,510" fill="none" stroke="rgba(212,160,23,.2)" stroke-width="1" stroke-dasharray="5 4"><animate attributeName="stroke-dashoffset" values="0;-180" dur="10s" repeatCount="indefinite"/></path>
+          <!-- Accra star -->
+          <text x="268" y="524" fill="rgba(206,17,38,.35)" font-size="16" text-anchor="middle">★</text>
+          <!-- Compass -->
+          <g transform="translate(368,484)" opacity=".6">
+            <circle r="22" fill="rgba(255,255,255,.5)" stroke="rgba(0,107,63,.3)" stroke-width="1"/>
+            <polygon points="0,-16 3,0 0,-3 -3,0" fill="var(--red)"/>
+            <polygon points="0,16 3,0 0,3 -3,0" fill="rgba(100,100,100,.4)"/>
+            <circle r="2.5" fill="var(--ink)"/>
+            <text y="-18" fill="var(--ink)" font-size="7" text-anchor="middle" font-family="serif" font-weight="bold">N</text>
+          </g>
+          <g id="mkG"></g>
+        </svg>
+      </div>
+      <!-- MAP INFO PANEL -->
+      <div class="map-r" id="mR">
+        <div class="mwel" id="mWel">
+          <h3>Explore <span class="r">Gha</span><span class="y">na's</span> <span class="g">History</span></h3>
+          <p>This interactive map features <strong>10 historically significant locations</strong> — from ancient kingdoms and prehistoric settlements to colonial forts and independence landmarks.</p>
+          <p>Click any glowing marker on the map to reveal the site's complete history and significance.</p>
+          <div class="mhint">◆ Click glowing markers to explore<br>◆ Use + − buttons or scroll to zoom<br>◆ Click the site list below the map</div>
+        </div>
+        <div id="mPanels"></div>
+      </div>
+    </div>
+    <div class="slist" id="sList" style="margin-top:3px;"></div>
+  </div>
+
+  <div style="padding:36px 56px 0;">
+    <div class="pgnav" style="border-top:2px solid var(--b1);padding-left:0;padding-right:0;">
+      <button class="pgnbtn" onclick="gp('modern')"><span class="pgnarr L">←</span><div><span class="pgnlbl">Back to</span><span class="pgntitle">Modern Ghana</span></div></button>
+      <button class="pgnbtn" onclick="gp('home')"><div style="text-align:right"><span class="pgnlbl">Return to</span><span class="pgntitle">Home</span></div><span class="pgnarr R">↑</span></button>
+    </div>
+  </div>
+
+  <div class="kente-stripe kente-thin"></div>
+  <footer>
+    <div class="ft-brand">Ghana Historical</div>
+    <div class="ft-sub">The Complete National Journey · Interactive Map · All Eras</div>
+    <div class="ft-motto">"Freedom and Justice" — Motto of the Republic of Ghana</div>
+    <div class="ft-links"><a onclick="gp('home')">Home</a><a onclick="gp('origins')">Origins</a><a onclick="gp('kingdoms')">Kingdoms</a><a onclick="gp('colonial')">Colonial</a><a onclick="gp('freedom')">Freedom</a><a onclick="gp('modern')">Modern</a></div>
+  </footer>
+</div>
+
+<!-- ════════════════════════════════════════════════════
+  JAVASCRIPT
+════════════════════════════════════════════════════ -->
+<script>
+/* ── MOBILE NAV ── */
+function toggleMob(){document.getElementById('navMob').classList.toggle('open');}
+function closeMob(){document.getElementById('navMob').classList.remove('open');}
+
+/* ── NAVIGATION ── */
+const PGS=['home','origins','kingdoms','colonial','freedom','modern','map'];
+let cur='home';
+function gp(id){
+  if(id===cur) return;
+  const ov=document.getElementById('ovl');
+  ov.classList.add('on');
+  setTimeout(()=>{
+    document.querySelectorAll('.pg').forEach(p=>p.classList.remove('on'));
+    const t=document.getElementById(id);if(t) t.classList.add('on');
+    cur=id;window.scrollTo({top:0,behavior:'instant'});
+    ov.classList.remove('on');
+    document.querySelectorAll('.nav-links a[data-pg]').forEach(a=>a.classList.toggle('act',a.dataset.pg===id));
+    setTimeout(initReveal,80);setTimeout(initTL,120);
+  },430);
+}
+document.addEventListener('keydown',e=>{
+  const i=PGS.indexOf(cur);
+  if(e.key==='ArrowRight'&&i<PGS.length-1) gp(PGS[i+1]);
+  if(e.key==='ArrowLeft'&&i>0) gp(PGS[i-1]);
+});
+
+/* ── REVEAL ── */
+const ro=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');ro.unobserve(e.target);}});},{threshold:.1});
+function initReveal(){document.querySelectorAll('.pg.on .rv,.pg.on .rv2').forEach(el=>{if(!el.classList.contains('in'))ro.observe(el);});}
+initReveal();
+const tlo=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');tlo.unobserve(e.target);}});},{threshold:.1});
+function initTL(){document.querySelectorAll('.pg.on .tl-item').forEach(el=>{if(!el.classList.contains('in'))tlo.observe(el);});}
+setTimeout(initTL,180);
+
+/* ── KINGDOM & ACCORDION ── */
+function toggleKB(h){
+  const item=h.parentElement,was=item.classList.contains('open');
+  h.closest('.pgb')?.querySelectorAll('.kb').forEach(b=>b.classList.remove('open'));
+  if(!was) item.classList.add('open');
+}
+function toggleAcc(h){
+  const item=h.parentElement,was=item.classList.contains('open');
+  h.parentElement.parentElement.querySelectorAll('.acc').forEach(a=>a.classList.remove('open'));
+  if(!was) item.classList.add('open');
+}
+
+/* ── MAP ZOOM ── */
+let zs=1;
+function zM(f){zs=Math.min(3,Math.max(.55,zs*f));const s=document.getElementById('ghSVG');if(s){s.style.transform=`scale(${zs})`;s.style.transition='transform .3s';}}
+function rM(){zs=1;zM(1);}
+
+/* ── MAP SITES ── */
+const SITES=[
+  {id:'kintampo',name:'Kintampo Culture',period:'c. 2000–1500 BCE',era:'Ancient Era',col:'#D4A017',
+   coords:{x:195,y:228},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brong-Ahafo_Region_-_Ghana.jpg/400px-Brong-Ahafo_Region_-_Ghana.jpg',
+   tag:"West Africa's earliest known agricultural civilisation — 4,000 years old",
+   facts:[['~4000 Yrs','Culture Age'],['500+','Sites Found']],
+   ec:{bg:'rgba(212,160,23,.1)',bdr:'#D4A017',txt:'#6B4E0E',lbl:'Ancient Era'},
+   body:`<p>The <strong>Kintampo Culture (~2000–1500 BCE)</strong> is one of West Africa's most important prehistoric societies, found at 500+ sites in Brong-Ahafo. These people cultivated oil palms, domesticated cattle and goats, and created unique <strong>grooved stone rasps</strong> found nowhere else on Earth — the foundational transition from hunter-gathering to settled agricultural life. They are the root of all Ghanaian civilisation.</p>`},
+  {id:'dagbon',name:'Yendi — Kingdom of Dagbon',period:'c. 11th Century CE — Present',era:'Ancient Kingdom',col:'#D4A017',
+   coords:{x:295,y:95},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Northern_Region_Ghana.jpg/400px-Northern_Region_Ghana.jpg',
+   tag:"Ghana's oldest kingdom — 1,000 years of continuous rule, university, writing system",
+   facts:[['11th C.','Founded'],['Univ. 1700','Moliyili']],
+   ec:{bg:'rgba(212,160,23,.1)',bdr:'#D4A017',txt:'#6B4E0E',lbl:'Ancient Kingdom'},
+   body:`<p>The <strong>Kingdom of Dagbon</strong> is Ghana's oldest centralised kingdom, founded by Naa Gbewaa from Lake Chad origins around the 11th century. Established the <strong>University of Moliyili (1700)</strong>, pioneered a writing system before European arrival, reserved royal titles for women, and fiercely resisted the slave trade. The Yaa Naa rules from Yendi today after 1,000+ years.</p>`},
+  {id:'bono',name:'Bono-Manso — Bonoman Kingdom',period:'c. 11th–13th Century CE',era:'Ancient Kingdom',col:'#D4A017',
+   coords:{x:168,y:220},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/87/Brong-Ahafo_Region_-_Ghana.jpg/400px-Brong-Ahafo_Region_-_Ghana.jpg',
+   tag:'Mother of ALL Akan kingdoms — root of Ghana\'s entire forest civilisation',
+   facts:[['c. 1100 CE','Begho Trade'],['All Akan','Descend Here']],
+   ec:{bg:'rgba(212,160,23,.1)',bdr:'#D4A017',txt:'#6B4E0E',lbl:'Ancient Kingdom'},
+   body:`<p><strong>Bonoman</strong> is the founding cradle of every Akan kingdom — Denkyira, Ashanti, Akwamu, Akyem, Fante all trace their roots here. Its city Begho attracted Mali Empire caravans from 1100 CE. Bonoman established the matrilineal system, the stool tradition, and the Odwira festival — the constitutional foundations that all Akan states inherited.</p>`},
+  {id:'kumasi',name:'Kumasi — Ashanti Capital',period:'c. 1680 CE — Present',era:'Kingdom Era',col:'#CE1126',
+   coords:{x:196,y:360},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Manhyia_palace.jpg/400px-Manhyia_palace.jpg',
+   tag:'Heart of the greatest empire in West Africa — home of the Golden Stool',
+   facts:[['1680','Founded'],['3.6M','People Today']],
+   ec:{bg:'rgba(206,17,38,.08)',bdr:'#CE1126',txt:'#7A0A14',lbl:'Kingdom Era'},
+   body:`<p>Established by <strong>Osei Tutu I and Okomfo Anokye c. 1680</strong>. Kumasi became one of West Africa's greatest cities — described by British envoy Bowdich (1817) as rivalling European capitals. British forces burned it twice (1874 and 1900). The Ashanti rebuilt both times. The sacred <strong>Golden Stool</strong> was hidden in 1900 and never surrendered.</p>`},
+  {id:'elmina',name:'Elmina Castle',period:'1482 — 1872',era:'Colonial Era',col:'#006B3F',
+   coords:{x:148,y:510},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Elmina_Castle%2C_Ghana%2C_2013%281%29.jpg/400px-Elmina_Castle%2C_Ghana%2C_2013%281%29.jpg',
+   tag:'First European structure south of the Sahara — gateway to the slave trade',
+   facts:[['1482','Built by Portugal'],['UNESCO','World Heritage']],
+   ec:{bg:'rgba(0,107,63,.08)',bdr:'#006B3F',txt:'#004020',lbl:'Colonial Era'},
+   body:`<p>Built in <strong>1482</strong> by Portugal — the oldest European permanent structure south of the Sahara. Became a primary holding centre of the transatlantic slave trade. The <strong>Door of No Return</strong> is one of the most emotionally devastating sites in the world. Designated a <strong>UNESCO World Heritage Site</strong> in 1979.</p>`},
+  {id:'cape-coast',name:'Cape Coast Castle',period:'1653 — 1957',era:'Colonial Era',col:'#006B3F',
+   coords:{x:178,y:520},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Cape_Coast_Castle.jpg/400px-Cape_Coast_Castle.jpg',
+   tag:"Britain's colonial HQ — dungeon of suffering, cradle of resistance",
+   facts:[['1653','Founded'],['1979','UNESCO Listed']],
+   ec:{bg:'rgba(0,107,63,.08)',bdr:'#006B3F',txt:'#004020',lbl:'Colonial Era'},
+   body:`<p>Built by Sweden <strong>1653</strong>, seized by Britain 1664 — became the Gold Coast Colony's administrative capital. Dungeons held 1,000 enslaved people at a time directly below the colonial church. President Obama visited in 2009. Also the birthplace of Ghana's intellectual class and nationalist movement — from suffering, resistance was born.</p>`},
+  {id:'accra',name:'Accra — Independence Square',period:'1957 — Present',era:'Independence',col:'#D4A017',
+   coords:{x:268,y:530},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/Black_star_square_accra.jpg/400px-Black_star_square_accra.jpg',
+   tag:"Where Africa's freedom was declared at midnight, March 6, 1957",
+   facts:[['1957','Independence'],['1st','Sub-Saharan Africa']],
+   ec:{bg:'rgba(212,160,23,.1)',bdr:'#D4A017',txt:'#6B4E0E',lbl:'Independence'},
+   body:`<p>At midnight on <strong>March 6, 1957</strong>, 100,000 people witnessed Ghana's independence declaration — the first in sub-Saharan Africa. Nkrumah proclaimed: <em>"Ghana, your beloved country is free forever!"</em> The <strong>Black Star Gate</strong>, inspired by Marcus Garvey's Pan-African movement, overlooks this square. Within a decade, 30+ African nations followed Ghana's example.</p>`},
+  {id:'akosombo',name:'Akosombo Dam',period:'1961–1965',era:'Modern Era',col:'#CE1126',
+   coords:{x:328,y:388},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Lake_Volta_from_space.jpg/400px-Lake_Volta_from_space.jpg',
+   tag:"Nkrumah's industrial dream — world's largest man-made lake",
+   facts:[['8,502 km²','Lake Volta'],['80,000','Displaced']],
+   ec:{bg:'rgba(206,17,38,.08)',bdr:'#CE1126',txt:'#7A0A14',lbl:'Modern Era'},
+   body:`<p>Completed <strong>1965</strong>. Created <strong>Lake Volta</strong> — at completion the world's largest man-made lake (8,502 km²). Powered Ghana's industrialisation and supplied electricity to Togo and Benin. Required the displacement of <strong>80,000 people from 700 communities</strong> — their villages, shrines, and ancestral lands drowned beneath rising water.</p>`},
+  {id:'salaga',name:'Salaga — Internal Slave Market',period:'18th–19th Century',era:'Colonial Era',col:'#006B3F',
+   coords:{x:310,y:215},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/Northern_Region_Ghana.jpg/400px-Northern_Region_Ghana.jpg',
+   tag:'One of West Africa\'s largest internal slave markets — memorial site',
+   facts:[['18th C.','Market Active'],['1890s','Abolished']],
+   ec:{bg:'rgba(0,107,63,.08)',bdr:'#006B3F',txt:'#004020',lbl:'Colonial Era'},
+   body:`<p><strong>Salaga</strong> was one of West Africa's largest <strong>internal slave markets</strong>, operating from the 18th century until British abolition in the 1890s. Located at a major trade junction, captives from Saharan wars were bought and sold here, destined for Atlantic, North African, and Hausa markets. The preserved site — the old well, the trees to which people were chained — is a memorial to the slave trade's interior devastation.</p>`},
+  {id:'wa',name:'Wa — Wala Islamic Kingdom',period:'15th Century — Present',era:'Ancient Kingdom',col:'#D4A017',
+   coords:{x:112,y:130},img:'https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Upper_West_Region_of_Ghana.jpg/400px-Upper_West_Region_of_Ghana.jpg',
+   tag:'Five centuries of Islamic scholarship and Saharan trade',
+   facts:[['15th C.','Founded'],['500+ Yrs','Quranic Tradition']],
+   ec:{bg:'rgba(212,160,23,.1)',bdr:'#D4A017',txt:'#6B4E0E',lbl:'Ancient Kingdom'},
+   body:`<p>The <strong>Wala Kingdom</strong> was established in the 15th century by Mande-speaking leaders from the Sahel. The Wa Na exercises both political and Islamic spiritual authority. The <strong>Wa Naa Palace and Mosque</strong> — in Sudano-Sahelian mud-brick style — houses a tradition of Quranic scholarship spanning <strong>five unbroken centuries</strong>. The Wa Na rules today.</p>`}
+];
+
+function buildMap(){
+  const g=document.getElementById('mkG');g.innerHTML='';
+  SITES.forEach(s=>{
+    const el=document.createElementNS('http://www.w3.org/2000/svg','g');
+    el.setAttribute('class','sm');el.setAttribute('id','mk-'+s.id);
+    el.setAttribute('transform',`translate(${s.coords.x},${s.coords.y})`);
+    el.innerHTML=`<circle class="pls" r="7" fill="none" stroke="${s.col}" stroke-width="1.5"/><circle r="6" fill="${s.col}" stroke="rgba(255,255,255,.7)" stroke-width="1.5" opacity=".92"/><circle r="2.5" fill="rgba(255,255,255,.85)"/>`;
+    el.addEventListener('click',()=>selSite(s.id));
+    el.addEventListener('mouseenter',()=>SITES.forEach(ss=>document.getElementById('mk-'+ss.id)?.classList.toggle('dim',ss.id!==s.id)));
+    el.addEventListener('mouseleave',()=>SITES.forEach(ss=>document.getElementById('mk-'+ss.id)?.classList.remove('dim')));
+    g.appendChild(el);
+  });
+  // Panels
+  const pc=document.getElementById('mPanels');pc.innerHTML='';
+  SITES.forEach(s=>{
+    const ec=s.ec;
+    const d=document.createElement('div');d.className='msite';d.id='mp-'+s.id;
+    d.innerHTML=`
+      <div class="ms-img"><img src="${s.img}" alt="${s.name}" loading="lazy" onerror="this.style.display='none'"><div class="ms-ov"></div></div>
+      <div class="ms-hd">
+        <span class="ms-era-badge" style="color:${ec.txt};border-color:${ec.bdr};background:${ec.bg};">${ec.lbl}</span>
+        <div class="ms-name" style="color:${ec.bdr};">${s.name}</div>
+        <span class="ms-period">${s.period}</span>
+        <div class="ms-tag">${s.tag}</div>
+      </div>
+      <div class="ms-body">${s.body}<div class="ms-facts">${s.facts.map(f=>`<div class="ms-fn"><span class="ms-fn-n" style="color:${ec.bdr};">${f[0]}</span><span class="ms-fn-l">${f[1]}</span></div>`).join('')}</div></div>`;
+    pc.appendChild(d);
+  });
+  // List
+  const sl=document.getElementById('sList');sl.innerHTML='';
+  SITES.forEach(s=>{
+    const d=document.createElement('div');d.className='sbtn';d.id='sl-'+s.id;
+    d.innerHTML=`<div class="s-dot" style="background:${s.col};box-shadow:0 0 5px ${s.col}55;margin:0 auto 7px;"></div><div class="s-nm">${s.name}</div><div class="s-er">${s.era}</div>`;
+    d.addEventListener('click',()=>selSite(s.id));
+    sl.appendChild(d);
+  });
+}
+
+function selSite(id){
+  const s=SITES.find(x=>x.id===id);if(!s) return;
+  document.getElementById('mWel').style.display='none';
+  document.querySelectorAll('.msite').forEach(p=>p.classList.remove('on'));
+  document.getElementById('mp-'+id)?.classList.add('on');
+  document.querySelectorAll('.sbtn').forEach(b=>b.classList.remove('act'));
+  document.getElementById('sl-'+id)?.classList.add('act');
+}
+
+buildMap();
+</script>
+</body>
+</html>
